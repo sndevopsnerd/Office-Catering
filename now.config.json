@@ -1,0 +1,10 @@
+{
+    "scope": "x_803913_office_0",
+    "scopeId": "2f860f742fbc93101e77118a6fa4e3e1",
+    "name": "Office Party Catering",
+    "licensing": {
+        "enforceLicense": "none"
+    },
+    "description": "An application for booking catering services for office parties, allowing employees to request and manage catering orders.",
+    "ideCreated": "SNS"
+}

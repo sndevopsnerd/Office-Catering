@@ -1,0 +1,99 @@
+import {
+    BooleanColumn,
+    ChoiceColumn,
+    DecimalColumn,
+    MultiLineTextColumn,
+    ReferenceColumn,
+    StringColumn,
+    Table,
+} from '@servicenow/sdk/core'
+
+export const x_803913_office_0_menu_item = Table({
+    actions: {
+        read: true,
+        update: false,
+        delete: false,
+        create: false,
+    },
+    allowClientScripts: false,
+    allowConfiguration: false,
+    allowNewFields: false,
+    allowUiActions: false,
+    allowWebServiceAccess: true,
+    attributes: {
+        enforce_dot_walk_cross_scope_access: true,
+    },
+    display: 'name',
+    index: [
+        {
+            name: 'index',
+            unique: false,
+            element: 'vendor',
+        },
+    ],
+    label: 'Menu Item',
+    name: 'x_803913_office_0_menu_item',
+    schema: {
+        active: BooleanColumn({
+            default: true,
+        }),
+        description: MultiLineTextColumn({
+            maxLength: 1000,
+        }),
+        dietary_info: ChoiceColumn({
+            choices: {
+                regular: {
+                    label: 'Regular',
+                    sequence: 1,
+                },
+                vegetarian: {
+                    label: 'Vegetarian',
+                    sequence: 2,
+                },
+                gluten_free: {
+                    label: 'Gluten Free',
+                    sequence: 4,
+                },
+                vegan: {
+                    label: 'Vegan',
+                    sequence: 3,
+                },
+            },
+        }),
+        price: DecimalColumn({
+            mandatory: true,
+        }),
+        name: StringColumn({
+            label: 'Item Name',
+            mandatory: true,
+        }),
+        vendor: ReferenceColumn({
+            referenceTable: 'x_803913_office_0_vendor',
+        }),
+        category: ChoiceColumn({
+            choices: {
+                side: {
+                    label: 'Side Dish',
+                    sequence: 5,
+                },
+                dessert: {
+                    label: 'Dessert',
+                    sequence: 3,
+                },
+                appetizer: {
+                    label: 'Appetizer',
+                    sequence: 1,
+                },
+                main_course: {
+                    label: 'Main Course',
+                    sequence: 2,
+                },
+                beverage: {
+                    label: 'Beverage',
+                    sequence: 4,
+                },
+            },
+            mandatory: true,
+        }),
+    },
+})
