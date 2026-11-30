@@ -44,6 +44,7 @@ export const x_803913_office_0_request = Table({
     name: 'x_803913_office_0_request',
     schema: {
         status: ChoiceColumn({
+            dropdown: 'dropdown_with_none',
             default: 'draft',
             choices: {
                 submitted: {

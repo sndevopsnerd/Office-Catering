@@ -13,13 +13,25 @@ declare global {
                         table: 'sys_ux_app_route'
                         id: '0a130b83542d4d18bd4b85433d0bf111'
                     }
+                    '11de8ae2b1be54c0c732d05314116e2b': {
+                        table: 'sys_security_acl'
+                        id: '11de8ae2b1be54c0c732d05314116e2b'
+                    }
                     '14fbb605960b4c46b2cc038d26e0b9be': {
                         table: 'sys_ux_screen'
                         id: '14fbb605960b4c46b2cc038d26e0b9be'
                     }
+                    '17ad5742941176ca39b229912def5781': {
+                        table: 'sys_security_acl'
+                        id: '17ad5742941176ca39b229912def5781'
+                    }
                     '191b50d52f3c57101e77118a6fa4e382': {
                         table: 'sys_hub_flow_snapshot'
                         id: '191b50d52f3c57101e77118a6fa4e382'
+                    }
+                    '1c1f84c7982c2dad8695c70a943ffb88': {
+                        table: 'sys_security_acl'
+                        id: '1c1f84c7982c2dad8695c70a943ffb88'
                     }
                     '1c710f738bff44e0bf27516ab7d2978e': {
                         table: 'sys_script'
@@ -28,6 +40,10 @@ declare global {
                     '231bb78f5c2b4c6e820f1ebb7dd86514': {
                         table: 'sys_ux_applicability_m2m_list'
                         id: '231bb78f5c2b4c6e820f1ebb7dd86514'
+                    }
+                    '260db984751e7e94e872f1fabb1b9817': {
+                        table: 'sys_security_acl'
+                        id: '260db984751e7e94e872f1fabb1b9817'
                     }
                     '2709809c4b4c4b7493bc8947dd68513d': {
                         table: 'sys_ux_list'
@@ -49,9 +65,21 @@ declare global {
                         table: 'sys_ux_list'
                         id: '3306e77139f447c49894f2b0abeb5062'
                     }
+                    '3377bafb1625604ec39ad409f22b31fa': {
+                        table: 'sys_security_acl'
+                        id: '3377bafb1625604ec39ad409f22b31fa'
+                    }
+                    '379b94ab8e5773462835ecb282684519': {
+                        table: 'sys_security_acl'
+                        id: '379b94ab8e5773462835ecb282684519'
+                    }
                     '3d1b90d52f3c57101e77118a6fa4e339': {
                         table: 'sys_app_info'
                         id: '3d1b90d52f3c57101e77118a6fa4e339'
+                    }
+                    '41d51e8d78573f03d417c26890117f4a': {
+                        table: 'sys_security_acl'
+                        id: '41d51e8d78573f03d417c26890117f4a'
                     }
                     '45be531565ef46f4904f4d19ba0d030b': {
                         table: 'sys_ux_screen'
@@ -81,13 +109,25 @@ declare global {
                         table: 'sys_ux_screen_type'
                         id: '5208a7f4fe044cd596ab879bfcba621c'
                     }
+                    '56c67abd9c83b9b294717f7646ab9f3d': {
+                        table: 'sys_security_acl'
+                        id: '56c67abd9c83b9b294717f7646ab9f3d'
+                    }
                     '588520e483e848f6a5d70daa0f739c91': {
                         table: 'sys_ux_macroponent'
                         id: '588520e483e848f6a5d70daa0f739c91'
                     }
+                    '58bad7a606d7b262bf2bd815ec9be04d': {
+                        table: 'sys_security_acl'
+                        id: '58bad7a606d7b262bf2bd815ec9be04d'
+                    }
                     '5911d7b7cb7b415ba12aef09588873ff': {
                         table: 'par_dashboard_widget'
                         id: '5911d7b7cb7b415ba12aef09588873ff'
+                    }
+                    '6034298394e24bcdaa605ea7fda0046f': {
+                        table: 'sys_security_acl'
+                        id: '6034298394e24bcdaa605ea7fda0046f'
                     }
                     '63074150a9fb49eb8c9f43fb0ef40853': {
                         table: 'sys_ux_app_route'
@@ -112,6 +152,10 @@ declare global {
                     '6cd21f1e1e744364ab091d03d6619d7f': {
                         table: 'sys_ux_applicability_m2m_list'
                         id: '6cd21f1e1e744364ab091d03d6619d7f'
+                    }
+                    '74a84bb2d788242457b5f127cff10fe7': {
+                        table: 'sys_security_acl'
+                        id: '74a84bb2d788242457b5f127cff10fe7'
                     }
                     '7b801744e13d47f589f4a4370b51a7a7': {
                         table: 'sys_ux_page_property'
@@ -145,9 +189,17 @@ declare global {
                         table: 'sys_ux_list_category'
                         id: 'a0f05fc4b5244867a142bb233e7f209d'
                     }
+                    a3f1c2d4b5e64a7c8d9e0f1a2b3c4d5e: {
+                        table: 'sys_hub_action_instance_v2'
+                        id: 'a3f1c2d4b5e64a7c8d9e0f1a2b3c4d5e'
+                    }
                     a56fea19c5dd4580a14bfef332dec5d7: {
                         table: 'sys_ux_page_property'
                         id: 'a56fea19c5dd4580a14bfef332dec5d7'
+                    }
+                    ac11c8b0a93c863dd21ee00e7755e348: {
+                        table: 'sys_security_acl'
+                        id: 'ac11c8b0a93c863dd21ee00e7755e348'
                     }
                     af922db5f88e49dda51b734a8b6a3813: {
                         table: 'sys_ux_screen_type'
@@ -169,9 +221,17 @@ declare global {
                         table: 'sys_ux_list'
                         id: 'b3b1c16baad844a9b65f1692954e9011'
                     }
+                    b4a2d3e5c6f74b8d9eaf1b2c3d4e5f6a: {
+                        table: 'sys_hub_flow_logic_instance_v2'
+                        id: 'b4a2d3e5c6f74b8d9eaf1b2c3d4e5f6a'
+                    }
                     b6f0588f81154714805f11633b3eaea0: {
                         table: 'sys_ux_applicability'
                         id: 'b6f0588f81154714805f11633b3eaea0'
+                    }
+                    bd20178e689064165b4b9ef0a6ec6acc: {
+                        table: 'sys_security_acl'
+                        id: 'bd20178e689064165b4b9ef0a6ec6acc'
                     }
                     bom_json: {
                         table: 'sys_module'
@@ -188,6 +248,18 @@ declare global {
                     c362331224944506bd5f63e48f0ad20c: {
                         table: 'sys_ux_app_route'
                         id: 'c362331224944506bd5f63e48f0ad20c'
+                    }
+                    c5b3e4f6d7a85c9eafb02c3d4e5f6a7b: {
+                        table: 'sys_hub_action_instance_v2'
+                        id: 'c5b3e4f6d7a85c9eafb02c3d4e5f6a7b'
+                    }
+                    c88876df6cada8eb0876a3071f6b3775: {
+                        table: 'sys_security_acl'
+                        id: 'c88876df6cada8eb0876a3071f6b3775'
+                    }
+                    c94d867c74b9ff971f832f574f5d3a1e: {
+                        table: 'sys_security_acl'
+                        id: 'c94d867c74b9ff971f832f574f5d3a1e'
                     }
                     c9b3464c2bba40fda381fbd43a2bfc68: {
                         table: 'sys_script'
@@ -208,6 +280,10 @@ declare global {
                     d5ca16c57e5141fe965f0e5b9ab923f1: {
                         table: 'sys_ux_screen'
                         id: 'd5ca16c57e5141fe965f0e5b9ab923f1'
+                    }
+                    d6c4f5a7e8b96dafb0c13d4e5f6a7b8c: {
+                        table: 'sys_hub_flow_logic_instance_v2'
+                        id: 'd6c4f5a7e8b96dafb0c13d4e5f6a7b8c'
                     }
                     da5388ec00cd4d1c9e35cfd075e4a990: {
                         table: 'sys_ux_app_config'
@@ -233,6 +309,10 @@ declare global {
                         table: 'sys_hub_flow'
                         id: 'e6e1cd1ce525441495ecbe96b1a2e346'
                     }
+                    e7d5a6b8f9ca7eb0c1d24e5f6a7b8c9d: {
+                        table: 'sys_hub_action_instance_v2'
+                        id: 'e7d5a6b8f9ca7eb0c1d24e5f6a7b8c9d'
+                    }
                     ea3c5355f87c4a10a1a682c3659597d5: {
                         table: 'sys_hub_action_instance_v2'
                         id: 'ea3c5355f87c4a10a1a682c3659597d5'
@@ -240,6 +320,10 @@ declare global {
                     eac7599e1b204a2eaa8e55540dd7d81d: {
                         table: 'sys_script'
                         id: 'eac7599e1b204a2eaa8e55540dd7d81d'
+                    }
+                    efc787ee6b4aa05639c42705ff2ce465: {
+                        table: 'sys_security_acl'
+                        id: 'efc787ee6b4aa05639c42705ff2ce465'
                     }
                     f1f0a776ec724a488cf7b2e02027a65b: {
                         table: 'sys_ux_list'
@@ -271,6 +355,32 @@ declare global {
                     }
                 }
                 composite: [
+                    {
+                        table: 'sys_security_acl_role'
+                        id: '0710bb869dd34fbab38ca62bd8255a21'
+                        key: {
+                            sys_security_acl: 'bd20178e689064165b4b9ef0a6ec6acc'
+                            sys_user_role: {
+                                id: '883b7463cdbc4915aec52f25279e1719'
+                                key: {
+                                    name: 'x_803913_office_0.catering_admin'
+                                }
+                            }
+                        }
+                    },
+                    {
+                        table: 'sys_security_acl_role'
+                        id: '0844dd8a68a4431cb8296c327f68d9c5'
+                        key: {
+                            sys_security_acl: '17ad5742941176ca39b229912def5781'
+                            sys_user_role: {
+                                id: '289b3bad3dd2463b9ccde32e9787c468'
+                                key: {
+                                    name: 'x_803913_office_0.catering_user'
+                                }
+                            }
+                        }
+                    },
                     {
                         table: 'sys_hub_flow_input'
                         id: '091b50d52f3c57101e77118a6fa4e301'
@@ -378,6 +488,19 @@ declare global {
                                 }
                             }
                             sys_domain: 'global'
+                        }
+                    },
+                    {
+                        table: 'sys_security_acl_role'
+                        id: '1454382a90cf4248a895d7a91f668b16'
+                        key: {
+                            sys_security_acl: '58bad7a606d7b262bf2bd815ec9be04d'
+                            sys_user_role: {
+                                id: '883b7463cdbc4915aec52f25279e1719'
+                                key: {
+                                    name: 'x_803913_office_0.catering_admin'
+                                }
+                            }
                         }
                     },
                     {
@@ -509,6 +632,19 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_security_acl_role'
+                        id: '24f8e975ffb04185919763a3d1bc548d'
+                        key: {
+                            sys_security_acl: 'efc787ee6b4aa05639c42705ff2ce465'
+                            sys_user_role: {
+                                id: '883b7463cdbc4915aec52f25279e1719'
+                                key: {
+                                    name: 'x_803913_office_0.catering_admin'
+                                }
+                            }
+                        }
+                    },
+                    {
                         table: 'sys_choice'
                         id: '259f594e62604c5d85544309a1b82519'
                         key: {
@@ -610,6 +746,19 @@ declare global {
                             value: 'draft'
                             language: 'en'
                             dependent_value: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_security_acl_role'
+                        id: '2d317bac93154b92961946304981304b'
+                        key: {
+                            sys_security_acl: 'c94d867c74b9ff971f832f574f5d3a1e'
+                            sys_user_role: {
+                                id: '883b7463cdbc4915aec52f25279e1719'
+                                key: {
+                                    name: 'x_803913_office_0.catering_admin'
+                                }
+                            }
                         }
                     },
                     {
@@ -732,6 +881,19 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_security_acl_role'
+                        id: '3822f0a64e1e48e38e9256c5733f7031'
+                        key: {
+                            sys_security_acl: 'ac11c8b0a93c863dd21ee00e7755e348'
+                            sys_user_role: {
+                                id: '883b7463cdbc4915aec52f25279e1719'
+                                key: {
+                                    name: 'x_803913_office_0.catering_admin'
+                                }
+                            }
+                        }
+                    },
+                    {
                         table: 'sys_ui_element'
                         id: '39e7e9176ec34608bf24d545916507dd'
                         key: {
@@ -753,6 +915,19 @@ declare global {
                         id: '3a0b9c952f3c57101e77118a6fa4e30b'
                         key: {
                             name: 'x_803913_office_0_vendor'
+                        }
+                    },
+                    {
+                        table: 'sys_security_acl_role'
+                        id: '3a5ba01060fb47899e8943de24ae6730'
+                        key: {
+                            sys_security_acl: 'efc787ee6b4aa05639c42705ff2ce465'
+                            sys_user_role: {
+                                id: '289b3bad3dd2463b9ccde32e9787c468'
+                                key: {
+                                    name: 'x_803913_office_0.catering_user'
+                                }
+                            }
                         }
                     },
                     {
@@ -837,6 +1012,19 @@ declare global {
                             }
                             element: 'party_date'
                             position: '6'
+                        }
+                    },
+                    {
+                        table: 'sys_security_acl_role'
+                        id: '40b1ae4663b84c9b9937736694e29d8f'
+                        key: {
+                            sys_security_acl: '74a84bb2d788242457b5f127cff10fe7'
+                            sys_user_role: {
+                                id: '883b7463cdbc4915aec52f25279e1719'
+                                key: {
+                                    name: 'x_803913_office_0.catering_admin'
+                                }
+                            }
                         }
                     },
                     {
@@ -1068,6 +1256,19 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_security_acl_role'
+                        id: '57c703908cef4cdd9ea7edbe1a5e31f2'
+                        key: {
+                            sys_security_acl: '6034298394e24bcdaa605ea7fda0046f'
+                            sys_user_role: {
+                                id: '883b7463cdbc4915aec52f25279e1719'
+                                key: {
+                                    name: 'x_803913_office_0.catering_admin'
+                                }
+                            }
+                        }
+                    },
+                    {
                         table: 'sys_ui_element'
                         id: '5826f4e8db744049839b464feb4ad36f'
                         key: {
@@ -1284,6 +1485,19 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_security_acl_role'
+                        id: '6c7514539b0642fc922601a7c8afd13d'
+                        key: {
+                            sys_security_acl: '260db984751e7e94e872f1fabb1b9817'
+                            sys_user_role: {
+                                id: '883b7463cdbc4915aec52f25279e1719'
+                                key: {
+                                    name: 'x_803913_office_0.catering_admin'
+                                }
+                            }
+                        }
+                    },
+                    {
                         table: 'sys_ui_element'
                         id: '6cbc15c1b26747d4b363bb7275b832e5'
                         key: {
@@ -1433,6 +1647,19 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_security_acl_role'
+                        id: '7f11b90b7b1843fcb04176ee77c86d56'
+                        key: {
+                            sys_security_acl: '1c1f84c7982c2dad8695c70a943ffb88'
+                            sys_user_role: {
+                                id: '883b7463cdbc4915aec52f25279e1719'
+                                key: {
+                                    name: 'x_803913_office_0.catering_admin'
+                                }
+                            }
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: '8056892c82bf4d009730b706ef02d059'
                         key: {
@@ -1466,6 +1693,19 @@ declare global {
                             name: 'x_803913_office_0_vendor'
                             element: 'NULL'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_security_acl_role'
+                        id: '83b4084f7dcf4146a2ef460e1d6d9d11'
+                        key: {
+                            sys_security_acl: '379b94ab8e5773462835ecb282684519'
+                            sys_user_role: {
+                                id: '883b7463cdbc4915aec52f25279e1719'
+                                key: {
+                                    name: 'x_803913_office_0.catering_admin'
+                                }
+                            }
                         }
                     },
                     {
@@ -1516,6 +1756,19 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_security_acl_role'
+                        id: '8bad8063879c45bd8cc2a0b07a7157d2'
+                        key: {
+                            sys_security_acl: '41d51e8d78573f03d417c26890117f4a'
+                            sys_user_role: {
+                                id: '883b7463cdbc4915aec52f25279e1719'
+                                key: {
+                                    name: 'x_803913_office_0.catering_admin'
+                                }
+                            }
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: '8c1f3d3a75c74829bd429a17b2483359'
                         key: {
@@ -1547,6 +1800,19 @@ declare global {
                         key: {
                             name: 'x_803913_office_0_menu_item'
                             element: 'vendor'
+                        }
+                    },
+                    {
+                        table: 'sys_security_acl_role'
+                        id: '8e0f1616498e4ccc91ff166e01ee56d9'
+                        key: {
+                            sys_security_acl: '56c67abd9c83b9b294717f7646ab9f3d'
+                            sys_user_role: {
+                                id: '883b7463cdbc4915aec52f25279e1719'
+                                key: {
+                                    name: 'x_803913_office_0.catering_admin'
+                                }
+                            }
                         }
                     },
                     {
@@ -1645,6 +1911,19 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_security_acl_role'
+                        id: '9763b3721baa46388555a94b44b41af2'
+                        key: {
+                            sys_security_acl: '11de8ae2b1be54c0c732d05314116e2b'
+                            sys_user_role: {
+                                id: '883b7463cdbc4915aec52f25279e1719'
+                                key: {
+                                    name: 'x_803913_office_0.catering_admin'
+                                }
+                            }
+                        }
+                    },
+                    {
                         table: 'sys_ui_element'
                         id: '994286546b2f4710abe70d9312dfed4e'
                         key: {
@@ -1733,6 +2012,19 @@ declare global {
                                 id: '9706354bc713330072b211d4d8c260be'
                                 key: {
                                     name: 'canvas_admin'
+                                }
+                            }
+                        }
+                    },
+                    {
+                        table: 'sys_security_acl_role'
+                        id: 'a0751d6994bf4163899786a9174a100f'
+                        key: {
+                            sys_security_acl: 'c94d867c74b9ff971f832f574f5d3a1e'
+                            sys_user_role: {
+                                id: '289b3bad3dd2463b9ccde32e9787c468'
+                                key: {
+                                    name: 'x_803913_office_0.catering_user'
                                 }
                             }
                         }
@@ -1896,6 +2188,19 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_security_acl_role'
+                        id: 'bbe88b0786dc4a3fa06f7404facd236c'
+                        key: {
+                            sys_security_acl: 'ac11c8b0a93c863dd21ee00e7755e348'
+                            sys_user_role: {
+                                id: '289b3bad3dd2463b9ccde32e9787c468'
+                                key: {
+                                    name: 'x_803913_office_0.catering_user'
+                                }
+                            }
+                        }
+                    },
+                    {
                         table: 'sys_ui_element'
                         id: 'c0614b0b78274128912ad70844e50556'
                         key: {
@@ -1953,6 +2258,14 @@ declare global {
                         id: 'c98ecd76b76644b39fd4d522cfb08354'
                         key: {
                             name: 'x_803913_office_0/catering-portal.js.map'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: 'c9f682d7637348249579285cb951e8a6'
+                        key: {
+                            name: 'x_803913_office_0_vendor'
+                            element: 'vendor_manager_group'
                         }
                     },
                     {
@@ -2136,6 +2449,32 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_security_acl_role'
+                        id: 'e19dbbdb148f41928da13a845367d2eb'
+                        key: {
+                            sys_security_acl: '3377bafb1625604ec39ad409f22b31fa'
+                            sys_user_role: {
+                                id: '883b7463cdbc4915aec52f25279e1719'
+                                key: {
+                                    name: 'x_803913_office_0.catering_admin'
+                                }
+                            }
+                        }
+                    },
+                    {
+                        table: 'sys_security_acl_role'
+                        id: 'e294af50e90e43ccb2ceb2790c289129'
+                        key: {
+                            sys_security_acl: '74a84bb2d788242457b5f127cff10fe7'
+                            sys_user_role: {
+                                id: '289b3bad3dd2463b9ccde32e9787c468'
+                                key: {
+                                    name: 'x_803913_office_0.catering_user'
+                                }
+                            }
+                        }
+                    },
+                    {
                         table: 'sys_ui_form_section'
                         id: 'e630bc186c6f4bb6ba9299c9bd968799'
                         key: {
@@ -2164,6 +2503,28 @@ declare global {
                         key: {
                             name: 'x_803913_office_0_request'
                             element: 'party_date'
+                        }
+                    },
+                    {
+                        table: 'sys_security_acl_role'
+                        id: 'e9b647d1dd38488b893d6aeb13770e00'
+                        key: {
+                            sys_security_acl: '41d51e8d78573f03d417c26890117f4a'
+                            sys_user_role: {
+                                id: '289b3bad3dd2463b9ccde32e9787c468'
+                                key: {
+                                    name: 'x_803913_office_0.catering_user'
+                                }
+                            }
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: 'ea095cf01c454839a3a9c438536e01ea'
+                        key: {
+                            name: 'x_803913_office_0_vendor'
+                            element: 'vendor_manager_group'
+                            language: 'en'
                         }
                     },
                     {
@@ -2221,6 +2582,19 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_security_acl_role'
+                        id: 'f0fcdde072c64807922b5f4a5f5e1e53'
+                        key: {
+                            sys_security_acl: '379b94ab8e5773462835ecb282684519'
+                            sys_user_role: {
+                                id: '289b3bad3dd2463b9ccde32e9787c468'
+                                key: {
+                                    name: 'x_803913_office_0.catering_user'
+                                }
+                            }
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: 'f1f006420b794134a0c3b1b19720915c'
                         key: {
@@ -2254,6 +2628,19 @@ declare global {
                             }
                             element: '.begin_split'
                             position: '0'
+                        }
+                    },
+                    {
+                        table: 'sys_security_acl_role'
+                        id: 'f3b79f694683461293ef1ae275a2adb3'
+                        key: {
+                            sys_security_acl: '17ad5742941176ca39b229912def5781'
+                            sys_user_role: {
+                                id: '883b7463cdbc4915aec52f25279e1719'
+                                key: {
+                                    name: 'x_803913_office_0.catering_admin'
+                                }
+                            }
                         }
                     },
                     {
@@ -2312,6 +2699,19 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_security_acl_role'
+                        id: 'f760ccf556e14b4f999f1480a628a727'
+                        key: {
+                            sys_security_acl: '1c1f84c7982c2dad8695c70a943ffb88'
+                            sys_user_role: {
+                                id: '289b3bad3dd2463b9ccde32e9787c468'
+                                key: {
+                                    name: 'x_803913_office_0.catering_user'
+                                }
+                            }
+                        }
+                    },
+                    {
                         table: 'sys_ui_element'
                         id: 'f84ca3cc414143c1b4a0ef5ebf6bdd9d'
                         key: {
@@ -2345,6 +2745,19 @@ declare global {
                             value: 'vegan'
                             language: 'en'
                             dependent_value: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_security_acl_role'
+                        id: 'fa130be84b10447888a15eb6a3dc2930'
+                        key: {
+                            sys_security_acl: 'c88876df6cada8eb0876a3071f6b3775'
+                            sys_user_role: {
+                                id: '883b7463cdbc4915aec52f25279e1719'
+                                key: {
+                                    name: 'x_803913_office_0.catering_admin'
+                                }
+                            }
                         }
                     },
                     {
