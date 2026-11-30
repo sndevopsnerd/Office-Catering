@@ -357,14 +357,52 @@ declare global {
                         table: 'sys_script_client'
                         id: '8cd3913940f443af9179fd60d2f74df1'
                     }
+                    request_min_value_validation: {
+                        table: 'sys_script'
+                        id: 'c1ce11f90c60490a8de20ffd3f92154d'
+                    }
                 }
                 composite: [
+                    {
+                        table: 'sys_ui_list'
+                        id: '039ab93e2f78d3501e77118a6fa4e3ce'
+                        key: {
+                            name: 'x_803913_office_0_vendor'
+                            view: {
+                                id: '7c10f2738c1103100a22deb6dd2b4e04'
+                                key: {
+                                    name: 'sys_ref_list'
+                                }
+                            }
+                            sys_domain: 'global'
+                            element: 'NULL'
+                            relationship: 'NULL'
+                            parent: 'NULL'
+                        }
+                    },
                     {
                         table: 'sys_dictionary'
                         id: '04976f8b05704d20a671d27b12b24d5f'
                         key: {
                             name: 'x_803913_office_0_request'
                             element: 'vendor_company'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '05d446b62ff8d3501e77118a6fa4e319'
+                        key: {
+                            sys_ui_section: {
+                                id: '129de4d959f0434e9cf2b1fc42be4f45'
+                                key: {
+                                    name: 'x_803913_office_0_vendor'
+                                    caption: 'Vendor Details'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'name'
+                            position: '0'
                         }
                     },
                     {
@@ -396,7 +434,7 @@ declare global {
                     {
                         table: 'sys_hub_flow_input'
                         id: '091b50d52f3c57101e77118a6fa4e301'
-                        deleted: true
+                        deleted: false
                         key: {
                             model: 'e6e1cd1ce525441495ecbe96b1a2e346'
                             element: 'changed_fields'
@@ -473,7 +511,7 @@ declare global {
                     {
                         table: 'sys_hub_flow_input'
                         id: '111b50d52f3c57101e77118a6fa4e387'
-                        deleted: true
+                        deleted: false
                         key: {
                             model: '191b50d52f3c57101e77118a6fa4e382'
                             element: 'current'
@@ -555,7 +593,7 @@ declare global {
                     {
                         table: 'sys_documentation'
                         id: '191b50d52f3c57101e77118a6fa4e3aa'
-                        deleted: true
+                        deleted: false
                         key: {
                             name: 'var__m_sys_hub_flow_input_191b50d52f3c57101e77118a6fa4e382'
                             element: 'current'
@@ -565,7 +603,7 @@ declare global {
                     {
                         table: 'sys_hub_flow_input'
                         id: '191b50d52f3c57101e77118a6fa4e3ba'
-                        deleted: true
+                        deleted: false
                         key: {
                             model: '191b50d52f3c57101e77118a6fa4e382'
                             element: 'table_name'
@@ -909,7 +947,7 @@ declare global {
                     {
                         table: 'sys_hub_flow_input'
                         id: '381b10d52f3c57101e77118a6fa4e3a1'
-                        deleted: true
+                        deleted: false
                         key: {
                             model: 'e6e1cd1ce525441495ecbe96b1a2e346'
                             element: 'table_name'
@@ -1115,7 +1153,7 @@ declare global {
                     {
                         table: 'sn_glider_source_artifact_m2m'
                         id: '43610c56ebc74195bdabf06bd9c2066a'
-                        deleted: true
+                        deleted: false
                         key: {
                             application_file: 'a02a3f73af2d41718501ea441dd92d8d'
                             source_artifact: '51f500ed2e3c4b17a55f9c430c57686b'
@@ -1128,6 +1166,24 @@ declare global {
                             name: 'x_803913_office_0_menu_item'
                             element: 'NULL'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_list_element'
+                        id: '4634ce362ff8d3501e77118a6fa4e3f1'
+                        key: {
+                            list_id: {
+                                id: '8fc8ad512ff497101e77118a6fa4e3bc'
+                                key: {
+                                    name: 'x_803913_office_0_vendor'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'vendor_manager_group'
                         }
                     },
                     {
@@ -1144,7 +1200,7 @@ declare global {
                     {
                         table: 'sys_ui_list_element'
                         id: '47c8e1912ff497101e77118a6fa4e344'
-                        deleted: true
+                        deleted: false
                         key: {
                             list_id: {
                                 id: '8fc8ad512ff497101e77118a6fa4e3bc'
@@ -1163,7 +1219,7 @@ declare global {
                     {
                         table: 'sn_glider_source_artifact'
                         id: '4a8a3f93b4fe48338e23a2f78ac4f0f6'
-                        deleted: true
+                        deleted: false
                         key: {
                             name: 'x_803913_office_0_catering_portal.do - BYOUI Files'
                         }
@@ -1188,7 +1244,7 @@ declare global {
                     {
                         table: 'sys_ui_list_element'
                         id: '4bc8e1912ff497101e77118a6fa4e343'
-                        deleted: true
+                        deleted: false
                         key: {
                             list_id: {
                                 id: '8fc8ad512ff497101e77118a6fa4e3bc'
@@ -1257,7 +1313,7 @@ declare global {
                     {
                         table: 'sys_ui_list_element'
                         id: '4fc8e1912ff497101e77118a6fa4e342'
-                        deleted: true
+                        deleted: false
                         key: {
                             list_id: {
                                 id: '8fc8ad512ff497101e77118a6fa4e3bc'
@@ -1310,7 +1366,7 @@ declare global {
                     {
                         table: 'sn_glider_source_artifact'
                         id: '51f500ed2e3c4b17a55f9c430c57686b'
-                        deleted: true
+                        deleted: false
                         key: {
                             name: 'x_803913_office_0_catering_dashboard.do - BYOUI Files'
                         }
@@ -1342,7 +1398,7 @@ declare global {
                     {
                         table: 'sn_glider_source_artifact_m2m'
                         id: '53da6209d17f4f81b914b7a6423ac1c7'
-                        deleted: true
+                        deleted: false
                         key: {
                             application_file: '803e6a3b0f5c4f30b4ab66b3467f6b67'
                             source_artifact: '4a8a3f93b4fe48338e23a2f78ac4f0f6'
@@ -1351,7 +1407,7 @@ declare global {
                     {
                         table: 'sys_documentation'
                         id: '551b50d52f3c57101e77118a6fa4e3c1'
-                        deleted: true
+                        deleted: false
                         key: {
                             name: 'var__m_sys_hub_flow_input_191b50d52f3c57101e77118a6fa4e382'
                             element: 'table_name'
@@ -1481,7 +1537,7 @@ declare global {
                     {
                         table: 'sys_hub_flow_input'
                         id: '5d1b50d52f3c57101e77118a6fa4e3ae'
-                        deleted: true
+                        deleted: false
                         key: {
                             model: '191b50d52f3c57101e77118a6fa4e382'
                             element: 'changed_fields'
@@ -1521,7 +1577,7 @@ declare global {
                     {
                         table: 'sn_glider_source_artifact_m2m'
                         id: '60fb200b6cac4f548bba2353cdbe0cf8'
-                        deleted: true
+                        deleted: false
                         key: {
                             application_file: 'edbfaeceb6ce4c12b158948e642646aa'
                             source_artifact: '51f500ed2e3c4b17a55f9c430c57686b'
@@ -1670,6 +1726,24 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_list_element'
+                        id: '6d6b79be2f78d3501e77118a6fa4e392'
+                        key: {
+                            list_id: {
+                                id: 'a56b79be2f78d3501e77118a6fa4e391'
+                                key: {
+                                    name: 'x_803913_office_0_menu_item'
+                                    view: '7c10f2738c1103100a22deb6dd2b4e04'
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'name'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: '6e81fec6920b4551b20272d7eb82af02'
                         key: {
@@ -1700,6 +1774,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: '76d939435e4d44938952874985cf2bc5'
+                        deleted: true
                         key: {
                             sys_ui_section: {
                                 id: '129de4d959f0434e9cf2b1fc42be4f45'
@@ -1742,7 +1817,7 @@ declare global {
                     {
                         table: 'sys_hub_flow_input'
                         id: '781b10d52f3c57101e77118a6fa4e3f6'
-                        deleted: true
+                        deleted: false
                         key: {
                             model: 'e6e1cd1ce525441495ecbe96b1a2e346'
                             element: 'current'
@@ -1847,7 +1922,7 @@ declare global {
                     {
                         table: 'sys_documentation'
                         id: '811b50d52f3c57101e77118a6fa4e309'
-                        deleted: true
+                        deleted: false
                         key: {
                             name: 'var__m_sys_hub_flow_input_e6e1cd1ce525441495ecbe96b1a2e346'
                             element: 'changed_fields'
@@ -1906,6 +1981,42 @@ declare global {
                         id: '862e1bd426594bbab260bd60546f1c31'
                         key: {
                             name: 'x_803913_office_0/catering-portal'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_list_element'
+                        id: '866b7dbe2f78d3501e77118a6fa4e30f'
+                        key: {
+                            list_id: {
+                                id: 'ce6b7dbe2f78d3501e77118a6fa4e30d'
+                                key: {
+                                    name: 'x_803913_office_0_request'
+                                    view: '7c10f2738c1103100a22deb6dd2b4e04'
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'party_name'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_list_element'
+                        id: '879ab93e2f78d3501e77118a6fa4e3d0'
+                        key: {
+                            list_id: {
+                                id: '039ab93e2f78d3501e77118a6fa4e3ce'
+                                key: {
+                                    name: 'x_803913_office_0_vendor'
+                                    view: '7c10f2738c1103100a22deb6dd2b4e04'
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'name'
                         }
                     },
                     {
@@ -1986,7 +2097,7 @@ declare global {
                     {
                         table: 'sys_ui_list'
                         id: '8fc8ad512ff497101e77118a6fa4e3bc'
-                        deleted: true
+                        deleted: false
                         key: {
                             name: 'x_803913_office_0_vendor'
                             view: {
@@ -2040,6 +2151,15 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_documentation'
+                        id: '9368b56c5d364b39b496a62e2de59ad0'
+                        key: {
+                            name: 'x_803913_office_0_vendor'
+                            element: 'vendor'
+                            language: 'en'
+                        }
+                    },
+                    {
                         table: 'ua_table_licensing_config'
                         id: '940b98952f3c57101e77118a6fa4e349'
                         key: {
@@ -2057,6 +2177,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: '958d03ae0fc64b6a932cc36b1d661e45'
+                        deleted: true
                         key: {
                             sys_ui_section: {
                                 id: '129de4d959f0434e9cf2b1fc42be4f45'
@@ -2083,7 +2204,7 @@ declare global {
                     {
                         table: 'sn_glider_source_artifact_m2m'
                         id: '962380b228f54f9da04b0e2155781199'
-                        deleted: true
+                        deleted: false
                         key: {
                             application_file: 'e7ff7ccf584e49e18a45dd52099d2fcc'
                             source_artifact: '51f500ed2e3c4b17a55f9c430c57686b'
@@ -2249,6 +2370,23 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_list'
+                        id: 'a56b79be2f78d3501e77118a6fa4e391'
+                        key: {
+                            name: 'x_803913_office_0_menu_item'
+                            view: {
+                                id: '7c10f2738c1103100a22deb6dd2b4e04'
+                                key: {
+                                    name: 'sys_ref_list'
+                                }
+                            }
+                            sys_domain: 'global'
+                            element: 'NULL'
+                            relationship: 'NULL'
+                            parent: 'NULL'
+                        }
+                    },
+                    {
                         table: 'sys_ui_element'
                         id: 'a5ad3020647d4ac48bd56eb2037c5b12'
                         key: {
@@ -2368,7 +2506,7 @@ declare global {
                     {
                         table: 'sn_glider_source_artifact_m2m'
                         id: 'b99d3730b0b24887b9de7923be61e553'
-                        deleted: true
+                        deleted: false
                         key: {
                             application_file: '0d0fa993420b4d7991c93523f67c8f35'
                             source_artifact: '4a8a3f93b4fe48338e23a2f78ac4f0f6'
@@ -2390,6 +2528,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: 'c0614b0b78274128912ad70844e50556'
+                        deleted: true
                         key: {
                             sys_ui_section: {
                                 id: '129de4d959f0434e9cf2b1fc42be4f45'
@@ -2414,7 +2553,7 @@ declare global {
                     {
                         table: 'sys_ui_list_element'
                         id: 'c3c8e1912ff497101e77118a6fa4e343'
-                        deleted: true
+                        deleted: false
                         key: {
                             list_id: {
                                 id: '8fc8ad512ff497101e77118a6fa4e3bc'
@@ -2464,6 +2603,23 @@ declare global {
                         id: 'c98ecd76b76644b39fd4d522cfb08354'
                         key: {
                             name: 'x_803913_office_0/catering-portal.js.map'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: 'c9d446b62ff8d3501e77118a6fa4e31a'
+                        key: {
+                            sys_ui_section: {
+                                id: '129de4d959f0434e9cf2b1fc42be4f45'
+                                key: {
+                                    name: 'x_803913_office_0_vendor'
+                                    caption: 'Vendor Details'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'vendor'
+                            position: '1'
                         }
                     },
                     {
@@ -2519,9 +2675,60 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_index'
+                        id: 'ce295ad84f9f442386dc5e42220e862e'
+                        key: {
+                            logical_table_name: 'x_803913_office_0_request'
+                            col_name_string: 'vendor_company'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_list_element'
+                        id: 'ce34ce362ff8d3501e77118a6fa4e3f0'
+                        key: {
+                            list_id: {
+                                id: '8fc8ad512ff497101e77118a6fa4e3bc'
+                                key: {
+                                    name: 'x_803913_office_0_vendor'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'vendor'
+                        }
+                    },
+                    {
+                        table: 'sys_index'
+                        id: 'ce56d4c0475f477f88e58e7419cb60fd'
+                        key: {
+                            logical_table_name: 'x_803913_office_0_vendor'
+                            col_name_string: 'vendor'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_list'
+                        id: 'ce6b7dbe2f78d3501e77118a6fa4e30d'
+                        key: {
+                            name: 'x_803913_office_0_request'
+                            view: {
+                                id: '7c10f2738c1103100a22deb6dd2b4e04'
+                                key: {
+                                    name: 'sys_ref_list'
+                                }
+                            }
+                            sys_domain: 'global'
+                            element: 'NULL'
+                            relationship: 'NULL'
+                            parent: 'NULL'
+                        }
+                    },
+                    {
                         table: 'sys_ui_list_element'
                         id: 'cfc8e1912ff497101e77118a6fa4e343'
-                        deleted: true
+                        deleted: false
                         key: {
                             list_id: {
                                 id: '8fc8ad512ff497101e77118a6fa4e3bc'
@@ -2564,7 +2771,7 @@ declare global {
                     {
                         table: 'sys_documentation'
                         id: 'd11b50d52f3c57101e77118a6fa4e3b6'
-                        deleted: true
+                        deleted: false
                         key: {
                             name: 'var__m_sys_hub_flow_input_191b50d52f3c57101e77118a6fa4e382'
                             element: 'changed_fields'
@@ -2696,6 +2903,14 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_dictionary'
+                        id: 'e213a0bbe54b4734b3a66075178e2e46'
+                        key: {
+                            name: 'x_803913_office_0_vendor'
+                            element: 'vendor'
+                        }
+                    },
+                    {
                         table: 'sys_security_acl_role'
                         id: 'e294af50e90e43ccb2ceb2790c289129'
                         key: {
@@ -2821,7 +3036,7 @@ declare global {
                     {
                         table: 'sn_glider_source_artifact_m2m'
                         id: 'eeaa9e3f528c4f9f85571259d65c7f61'
-                        deleted: true
+                        deleted: false
                         key: {
                             application_file: 'ac9f46747dd74c9d87efa95dea268414'
                             source_artifact: '4a8a3f93b4fe48338e23a2f78ac4f0f6'
@@ -2830,7 +3045,7 @@ declare global {
                     {
                         table: 'sys_documentation'
                         id: 'f01b10d52f3c57101e77118a6fa4e3fd'
-                        deleted: true
+                        deleted: false
                         key: {
                             name: 'var__m_sys_hub_flow_input_e6e1cd1ce525441495ecbe96b1a2e346'
                             element: 'current'
@@ -2853,6 +3068,7 @@ declare global {
                     {
                         table: 'sys_dictionary'
                         id: 'f1f006420b794134a0c3b1b19720915c'
+                        deleted: true
                         key: {
                             name: 'x_803913_office_0_request'
                             element: 'vendor'
@@ -2902,7 +3118,7 @@ declare global {
                     {
                         table: 'sys_documentation'
                         id: 'f41b10d52f3c57101e77118a6fa4e3f1'
-                        deleted: true
+                        deleted: false
                         key: {
                             name: 'var__m_sys_hub_flow_input_e6e1cd1ce525441495ecbe96b1a2e346'
                             element: 'table_name'

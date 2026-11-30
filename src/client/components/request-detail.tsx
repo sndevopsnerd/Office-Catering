@@ -15,7 +15,7 @@ export default function RequestDetail({ requestId, onBack }: Props) {
       sysId={requestId}
       isReadOnly={false}
     >
-      <FormActionBar onUiActionBarClicked={() => onBack()} />
+      <FormActionBar onSubmit={onBack} onCancel={onBack} />
       <FormColumnLayout />
     </RecordProvider>
   );

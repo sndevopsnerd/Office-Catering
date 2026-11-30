@@ -78,12 +78,26 @@ export const x_803913_office_0_vendor = Table({
             label: 'Phone Number',
             maxLength: 121,
         }),
+        vendor: ReferenceColumn({
+            label: [
+                {
+                    plural: '',
+                },
+            ],
+            maxLength: 32,
+            referenceTable: 'core_company',
+        }),
     },
     index: [
         {
             name: 'index',
             unique: false,
             element: 'vendor_manager_group',
+        },
+        {
+            name: 'index2',
+            unique: false,
+            element: 'vendor',
         },
     ],
 })
