@@ -357,6 +357,10 @@ declare global {
                         table: 'sys_script_client'
                         id: '8cd3913940f443af9179fd60d2f74df1'
                     }
+                    request_min_value_validation: {
+                        table: 'sys_script'
+                        id: 'c1ce11f90c60490a8de20ffd3f92154d'
+                    }
                 }
                 composite: [
                     {
