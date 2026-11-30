@@ -87,15 +87,20 @@ Flow(
             {
                 $id: Now.ID['b4a2d3e5c6f74b8d9eaf1b2c3d4e5f6a'],
                 condition: `${wfa.dataPill(approval.approval_state, 'choice')}=approved`,
+                annotation: '',
             },
             () => {
                 wfa.action(
                     action.core.updateRecord,
-                    { $id: Now.ID['c5b3e4f6d7a85c9eafb02c3d4e5f6a7b'] },
+                    {
+                        $id: Now.ID['c5b3e4f6d7a85c9eafb02c3d4e5f6a7b'],
+                    },
                     {
                         table_name: 'x_803913_office_0_request',
                         record: wfa.dataPill(_params.trigger.current, 'reference'),
-                        values: TemplateValue({ status: 'approved' }),
+                        values: TemplateValue({
+                            status: 'approved',
+                        }),
                     }
                 )
             }
@@ -104,15 +109,20 @@ Flow(
             {
                 $id: Now.ID['d6c4f5a7e8b96dafb0c13d4e5f6a7b8c'],
                 condition: `${wfa.dataPill(approval.approval_state, 'choice')}=rejected`,
+                annotation: '',
             },
             () => {
                 wfa.action(
                     action.core.updateRecord,
-                    { $id: Now.ID['e7d5a6b8f9ca7eb0c1d24e5f6a7b8c9d'] },
+                    {
+                        $id: Now.ID['e7d5a6b8f9ca7eb0c1d24e5f6a7b8c9d'],
+                    },
                     {
                         table_name: 'x_803913_office_0_request',
                         record: wfa.dataPill(_params.trigger.current, 'reference'),
-                        values: TemplateValue({ status: 'rejected' }),
+                        values: TemplateValue({
+                            status: 'rejected',
+                        }),
                     }
                 )
             }

@@ -30,7 +30,7 @@ export const x_803913_office_0_request = Table({
     display: 'party_name',
     index: [
         {
-            name: 'index',
+            name: 'index2',
             unique: false,
             element: 'requested_by',
         },
@@ -39,13 +39,18 @@ export const x_803913_office_0_request = Table({
             unique: false,
             element: 'vendor',
         },
+        {
+            name: 'index',
+            unique: false,
+            element: 'vendor_company',
+        },
     ],
     label: 'Catering Request',
     name: 'x_803913_office_0_request',
     schema: {
         status: ChoiceColumn({
-            dropdown: 'dropdown_without_none',
-            default: 'draft',
+            dropdown: 'dropdown_with_none',
+            default: '',
             choices: {
                 submitted: {
                     label: 'Submitted',
@@ -74,11 +79,6 @@ export const x_803913_office_0_request = Table({
             },
             maxLength: 40,
         }),
-        vendor: ReferenceColumn({
-            label: 'Catering Vendor',
-            referenceTable: 'x_803913_office_0_vendor',
-            maxLength: 32,
-        }),
         vendor_company: ReferenceColumn({
             label: 'Vendor Company',
             referenceTable: 'core_company',
@@ -90,6 +90,7 @@ export const x_803913_office_0_request = Table({
             readOnly: true,
             default: 'javascript:global.getNextObjNumberPadded();',
             maxLength: 121,
+            readOnlyOption: 'instance_configured',
         }),
         party_name: StringColumn({
             mandatory: true,
@@ -106,18 +107,16 @@ export const x_803913_office_0_request = Table({
         guest_count: IntegerColumn({
             label: 'Number of Guests',
             mandatory: true,
-            min: 1,
             maxLength: 0,
         }),
-        budget: IntegerColumn({
-            mandatory: true,
-            min: 1,
-            maxLength: 0,
+        budget: DecimalColumn({
+            mandatory: false,
+            maxLength: 15,
         }),
-        location: ReferenceColumn({
+        location: StringColumn({
             mandatory: true,
-            referenceTable: 'cmn_location',
-            maxLength: 32,
+            referenceTable: '',
+            maxLength: 121,
         }),
         requested_by: ReferenceColumn({
             referenceTable: 'sys_user',

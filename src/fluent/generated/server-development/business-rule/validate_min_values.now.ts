@@ -5,7 +5,7 @@ BusinessRule({
     name: 'Validate Guests and Budget Minimum',
     table: 'x_803913_office_0_request',
     when: 'before',
-    action: ['insert', 'update'],
+    action: ['update', 'insert'],
     order: 50,
     script: Now.include('./validate_min_values.server.js'),
 })

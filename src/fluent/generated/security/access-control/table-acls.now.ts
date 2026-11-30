@@ -6,6 +6,7 @@ Acl({
     table: 'x_803913_office_0_menu_item',
     operation: 'read',
     roles: ['x_803913_office_0.catering_user', 'x_803913_office_0.catering_admin'],
+    localOrExisting: 'Existing',
 })
 
 Acl({
@@ -14,6 +15,7 @@ Acl({
     table: 'x_803913_office_0_menu_item',
     operation: 'create',
     roles: ['x_803913_office_0.catering_user', 'x_803913_office_0.catering_admin'],
+    localOrExisting: 'Existing',
 })
 
 Acl({
@@ -22,6 +24,7 @@ Acl({
     table: 'x_803913_office_0_menu_item',
     operation: 'write',
     roles: ['x_803913_office_0.catering_admin'],
+    localOrExisting: 'Existing',
 })
 
 Acl({
@@ -30,6 +33,7 @@ Acl({
     table: 'x_803913_office_0_menu_item',
     operation: 'delete',
     roles: ['x_803913_office_0.catering_admin'],
+    localOrExisting: 'Existing',
 })
 
 Acl({
@@ -38,6 +42,7 @@ Acl({
     table: 'x_803913_office_0_line_item',
     operation: 'read',
     roles: ['x_803913_office_0.catering_user', 'x_803913_office_0.catering_admin'],
+    localOrExisting: 'Existing',
 })
 
 Acl({
@@ -46,6 +51,7 @@ Acl({
     table: 'x_803913_office_0_line_item',
     operation: 'create',
     roles: ['x_803913_office_0.catering_user', 'x_803913_office_0.catering_admin'],
+    localOrExisting: 'Existing',
 })
 
 Acl({
@@ -54,6 +60,7 @@ Acl({
     table: 'x_803913_office_0_line_item',
     operation: 'write',
     roles: ['x_803913_office_0.catering_admin'],
+    localOrExisting: 'Existing',
 })
 
 Acl({
@@ -62,6 +69,7 @@ Acl({
     table: 'x_803913_office_0_line_item',
     operation: 'delete',
     roles: ['x_803913_office_0.catering_admin'],
+    localOrExisting: 'Existing',
 })
 
 Acl({
@@ -70,6 +78,7 @@ Acl({
     table: 'x_803913_office_0_request',
     operation: 'read',
     roles: ['x_803913_office_0.catering_user', 'x_803913_office_0.catering_admin'],
+    localOrExisting: 'Existing',
 })
 
 Acl({
@@ -78,6 +87,7 @@ Acl({
     table: 'x_803913_office_0_request',
     operation: 'create',
     roles: ['x_803913_office_0.catering_user', 'x_803913_office_0.catering_admin'],
+    localOrExisting: 'Existing',
 })
 
 Acl({
@@ -86,6 +96,7 @@ Acl({
     table: 'x_803913_office_0_request',
     operation: 'write',
     roles: ['x_803913_office_0.catering_admin'],
+    localOrExisting: 'Existing',
 })
 
 Acl({
@@ -94,6 +105,7 @@ Acl({
     table: 'x_803913_office_0_request',
     operation: 'delete',
     roles: ['x_803913_office_0.catering_admin'],
+    localOrExisting: 'Existing',
 })
 
 Acl({
@@ -102,6 +114,7 @@ Acl({
     table: 'x_803913_office_0_vendor',
     operation: 'read',
     roles: ['x_803913_office_0.catering_user', 'x_803913_office_0.catering_admin'],
+    localOrExisting: 'Existing',
 })
 
 Acl({
@@ -110,6 +123,7 @@ Acl({
     table: 'x_803913_office_0_vendor',
     operation: 'create',
     roles: ['x_803913_office_0.catering_user', 'x_803913_office_0.catering_admin'],
+    localOrExisting: 'Existing',
 })
 
 Acl({
@@ -118,6 +132,7 @@ Acl({
     table: 'x_803913_office_0_vendor',
     operation: 'write',
     roles: ['x_803913_office_0.catering_admin'],
+    localOrExisting: 'Existing',
 })
 
 Acl({
@@ -126,4 +141,5 @@ Acl({
     table: 'x_803913_office_0_vendor',
     operation: 'delete',
     roles: ['x_803913_office_0.catering_admin'],
+    localOrExisting: 'Existing',
 })

@@ -15,6 +15,10 @@ Form({
                             type: 'table_field',
                         },
                         {
+                            field: 'vendor',
+                            type: 'table_field',
+                        },
+                        {
                             field: 'email',
                             type: 'table_field',
                         },
