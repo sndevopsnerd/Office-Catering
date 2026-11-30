@@ -72,16 +72,20 @@ export const x_803913_office_0_request = Table({
                     sequence: 5,
                 },
             },
+            maxLength: 40,
         }),
         vendor: ReferenceColumn({
             label: 'Preferred Vendor',
             referenceTable: 'x_803913_office_0_vendor',
+            maxLength: 32,
         }),
         number: StringColumn({
             default: 'javascript:global.getNextObjNumberPadded();',
+            maxLength: 121,
         }),
         party_name: StringColumn({
             mandatory: true,
+            maxLength: 121,
         }),
         special_instructions: MultiLineTextColumn({
             maxLength: 2000,
@@ -89,20 +93,27 @@ export const x_803913_office_0_request = Table({
         total_cost: DecimalColumn({
             readOnly: true,
             readOnlyOption: 'instance_configured',
+            maxLength: 15,
         }),
         guest_count: IntegerColumn({
             label: 'Number of Guests',
             mandatory: true,
+            maxLength: 0,
         }),
-        budget: DecimalColumn({}),
+        budget: DecimalColumn({
+            maxLength: 15,
+        }),
         location: StringColumn({
             mandatory: true,
+            maxLength: 121,
         }),
         requested_by: ReferenceColumn({
             referenceTable: 'sys_user',
+            maxLength: 32,
         }),
         party_date: DateTimeColumn({
             mandatory: true,
+            maxLength: 40,
         }),
     },
 })
