@@ -1,4 +1,4 @@
-import { BooleanColumn, ChoiceColumn, EmailColumn, StringColumn, Table } from '@servicenow/sdk/core'
+import { BooleanColumn, ChoiceColumn, EmailColumn, ReferenceColumn, StringColumn, Table } from '@servicenow/sdk/core'
 
 export const x_803913_office_0_vendor = Table({
     actions: {
@@ -28,6 +28,7 @@ export const x_803913_office_0_vendor = Table({
             mandatory: true,
         }),
         cuisine_type: ChoiceColumn({
+            dropdown: 'dropdown_with_none',
             choices: {
                 american: {
                     label: 'American',
@@ -62,6 +63,10 @@ export const x_803913_office_0_vendor = Table({
                     sequence: 1,
                 },
             },
+        }),
+        vendor_manager_group: ReferenceColumn({
+            label: 'Vendor Manager Group',
+            referenceTable: 'sys_user_group',
         }),
         phone: StringColumn({
             label: 'Phone Number',
