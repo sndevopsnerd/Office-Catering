@@ -353,8 +353,20 @@ declare global {
                         table: 'sys_module'
                         id: '4a1e76b8e9b94b8cbcfc3769eba2dc8a'
                     }
+                    request_min_value_check: {
+                        table: 'sys_script_client'
+                        id: '8cd3913940f443af9179fd60d2f74df1'
+                    }
                 }
                 composite: [
+                    {
+                        table: 'sys_dictionary'
+                        id: '04976f8b05704d20a671d27b12b24d5f'
+                        key: {
+                            name: 'x_803913_office_0_request'
+                            element: 'vendor_company'
+                        }
+                    },
                     {
                         table: 'sys_security_acl_role'
                         id: '0710bb869dd34fbab38ca62bd8255a21'
@@ -517,6 +529,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: '17da2853fb384551915f368a29bdd7c6'
+                        deleted: true
                         key: {
                             sys_ui_section: {
                                 id: '2d3f10802ae1457a8f6425038e4be1e3'
@@ -653,6 +666,28 @@ declare global {
                             value: 'mexican'
                             language: 'en'
                             dependent_value: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '25bf078ffca74ff59f198310a84d3c25'
+                        key: {
+                            sys_ui_section: {
+                                id: '2d3f10802ae1457a8f6425038e4be1e3'
+                                key: {
+                                    name: 'x_803913_office_0_request'
+                                    caption: 'Catering Request Details'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: '.end_split'
+                            position: '11'
                         }
                     },
                     {
@@ -1109,6 +1144,7 @@ declare global {
                     {
                         table: 'sys_ui_list_element'
                         id: '47c8e1912ff497101e77118a6fa4e344'
+                        deleted: true
                         key: {
                             list_id: {
                                 id: '8fc8ad512ff497101e77118a6fa4e3bc'
@@ -1152,6 +1188,7 @@ declare global {
                     {
                         table: 'sys_ui_list_element'
                         id: '4bc8e1912ff497101e77118a6fa4e343'
+                        deleted: true
                         key: {
                             list_id: {
                                 id: '8fc8ad512ff497101e77118a6fa4e3bc'
@@ -1177,6 +1214,28 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: '4e33e367f110428fbf799a8d30cf680a'
+                        key: {
+                            sys_ui_section: {
+                                id: '2d3f10802ae1457a8f6425038e4be1e3'
+                                key: {
+                                    name: 'x_803913_office_0_request'
+                                    caption: 'Catering Request Details'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'number'
+                            position: '14'
+                        }
+                    },
+                    {
                         table: 'sys_choice_set'
                         id: '4e48e4abb4e5426a87fe82b7fb9eb426'
                         key: {
@@ -1198,6 +1257,7 @@ declare global {
                     {
                         table: 'sys_ui_list_element'
                         id: '4fc8e1912ff497101e77118a6fa4e342'
+                        deleted: true
                         key: {
                             list_id: {
                                 id: '8fc8ad512ff497101e77118a6fa4e3bc'
@@ -1350,6 +1410,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: '59d37ec0079a45348b55fb26b96a5d29'
+                        deleted: true
                         key: {
                             sys_ui_section: {
                                 id: '2d3f10802ae1457a8f6425038e4be1e3'
@@ -1496,6 +1557,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: '630fc98ac31642e3b12fbd8f81a78f98'
+                        deleted: true
                         key: {
                             sys_ui_section: {
                                 id: '2d3f10802ae1457a8f6425038e4be1e3'
@@ -1519,6 +1581,28 @@ declare global {
                             value: 'appetizer'
                             language: 'en'
                             dependent_value: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '69fd2b0d7ff2472e9e78a4b582ab186a'
+                        key: {
+                            sys_ui_section: {
+                                id: '2d3f10802ae1457a8f6425038e4be1e3'
+                                key: {
+                                    name: 'x_803913_office_0_request'
+                                    caption: 'Catering Request Details'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'vendor_company'
+                            position: '10'
                         }
                     },
                     {
@@ -1709,6 +1793,28 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: '7e49637ba3fe48cd931cd4937889074f'
+                        key: {
+                            sys_ui_section: {
+                                id: '2d3f10802ae1457a8f6425038e4be1e3'
+                                key: {
+                                    name: 'x_803913_office_0_request'
+                                    caption: 'Catering Request Details'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'total_cost'
+                            position: '13'
+                        }
+                    },
+                    {
                         table: 'sys_security_acl_role'
                         id: '7f11b90b7b1843fcb04176ee77c86d56'
                         key: {
@@ -1880,6 +1986,7 @@ declare global {
                     {
                         table: 'sys_ui_list'
                         id: '8fc8ad512ff497101e77118a6fa4e3bc'
+                        deleted: true
                         key: {
                             name: 'x_803913_office_0_vendor'
                             view: {
@@ -2047,6 +2154,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: '9f9b251e36164068b53b19dda04b6548'
+                        deleted: true
                         key: {
                             sys_ui_section: {
                                 id: '2d3f10802ae1457a8f6425038e4be1e3'
@@ -2306,6 +2414,7 @@ declare global {
                     {
                         table: 'sys_ui_list_element'
                         id: 'c3c8e1912ff497101e77118a6fa4e343'
+                        deleted: true
                         key: {
                             list_id: {
                                 id: '8fc8ad512ff497101e77118a6fa4e3bc'
@@ -2393,6 +2502,15 @@ declare global {
                     },
                     {
                         table: 'sys_documentation'
+                        id: 'cd60ed7c42c14d1ea4a1ed2a278623c3'
+                        key: {
+                            name: 'x_803913_office_0_request'
+                            element: 'vendor_company'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
                         id: 'cd73959ce474492e9da16ed6e06bcc4a'
                         key: {
                             name: 'x_803913_office_0_menu_item'
@@ -2403,6 +2521,7 @@ declare global {
                     {
                         table: 'sys_ui_list_element'
                         id: 'cfc8e1912ff497101e77118a6fa4e343'
+                        deleted: true
                         key: {
                             list_id: {
                                 id: '8fc8ad512ff497101e77118a6fa4e3bc'
@@ -2587,6 +2706,28 @@ declare global {
                                     name: 'x_803913_office_0.catering_user'
                                 }
                             }
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: 'e55618afe70e4e27a5507953e9e251ea'
+                        key: {
+                            sys_ui_section: {
+                                id: '2d3f10802ae1457a8f6425038e4be1e3'
+                                key: {
+                                    name: 'x_803913_office_0_request'
+                                    caption: 'Catering Request Details'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'special_instructions'
+                            position: '12'
                         }
                     },
                     {

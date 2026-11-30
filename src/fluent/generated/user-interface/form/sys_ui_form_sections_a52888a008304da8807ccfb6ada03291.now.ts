@@ -44,6 +44,10 @@ Form({
                             field: 'vendor',
                             type: 'table_field',
                         },
+                        {
+                            field: 'vendor_company',
+                            type: 'table_field',
+                        },
                     ],
                 },
                 {

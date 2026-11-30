@@ -44,7 +44,7 @@ export const x_803913_office_0_request = Table({
     name: 'x_803913_office_0_request',
     schema: {
         status: ChoiceColumn({
-            dropdown: 'dropdown_with_none',
+            dropdown: 'dropdown_without_none',
             default: 'draft',
             choices: {
                 submitted: {
@@ -75,11 +75,19 @@ export const x_803913_office_0_request = Table({
             maxLength: 40,
         }),
         vendor: ReferenceColumn({
-            label: 'Preferred Vendor',
+            label: 'Catering Vendor',
             referenceTable: 'x_803913_office_0_vendor',
             maxLength: 32,
         }),
+        vendor_company: ReferenceColumn({
+            label: 'Vendor Company',
+            referenceTable: 'core_company',
+            referenceQual: 'vendor=true',
+            useReferenceQualifier: 'simple',
+            maxLength: 32,
+        }),
         number: StringColumn({
+            readOnly: true,
             default: 'javascript:global.getNextObjNumberPadded();',
             maxLength: 121,
         }),
@@ -98,14 +106,18 @@ export const x_803913_office_0_request = Table({
         guest_count: IntegerColumn({
             label: 'Number of Guests',
             mandatory: true,
+            min: 1,
             maxLength: 0,
         }),
-        budget: DecimalColumn({
-            maxLength: 15,
-        }),
-        location: StringColumn({
+        budget: IntegerColumn({
             mandatory: true,
-            maxLength: 121,
+            min: 1,
+            maxLength: 0,
+        }),
+        location: ReferenceColumn({
+            mandatory: true,
+            referenceTable: 'cmn_location',
+            maxLength: 32,
         }),
         requested_by: ReferenceColumn({
             referenceTable: 'sys_user',

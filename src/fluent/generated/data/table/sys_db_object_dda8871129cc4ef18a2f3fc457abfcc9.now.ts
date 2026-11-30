@@ -32,7 +32,7 @@ export const x_803913_office_0_vendor = Table({
             maxLength: 121,
         }),
         cuisine_type: ChoiceColumn({
-            dropdown: 'none',
+            dropdown: 'dropdown_without_none',
             choices: {
                 american: {
                     label: 'American',
