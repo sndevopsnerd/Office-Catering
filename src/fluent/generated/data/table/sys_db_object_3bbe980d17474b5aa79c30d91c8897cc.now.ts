@@ -42,7 +42,7 @@ export const x_803913_office_0_menu_item = Table({
             maxLength: 1000,
         }),
         dietary_info: ChoiceColumn({
-            dropdown: 'none',
+            dropdown: 'dropdown_without_none',
             choices: {
                 regular: {
                     label: 'Regular',
@@ -77,7 +77,7 @@ export const x_803913_office_0_menu_item = Table({
             maxLength: 32,
         }),
         category: ChoiceColumn({
-            dropdown: 'none',
+            dropdown: 'dropdown_without_none',
             choices: {
                 side: {
                     label: 'Side Dish',
