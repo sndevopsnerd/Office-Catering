@@ -21,14 +21,18 @@ export const x_803913_office_0_vendor = Table({
     schema: {
         active: BooleanColumn({
             default: true,
+            maxLength: 0,
         }),
-        email: EmailColumn({}),
+        email: EmailColumn({
+            maxLength: 40,
+        }),
         name: StringColumn({
             label: 'Vendor Name',
             mandatory: true,
+            maxLength: 121,
         }),
         cuisine_type: ChoiceColumn({
-            dropdown: 'dropdown_with_none',
+            dropdown: 'none',
             choices: {
                 american: {
                     label: 'American',
@@ -63,13 +67,23 @@ export const x_803913_office_0_vendor = Table({
                     sequence: 1,
                 },
             },
+            maxLength: 40,
         }),
         vendor_manager_group: ReferenceColumn({
             label: 'Vendor Manager Group',
             referenceTable: 'sys_user_group',
+            maxLength: 32,
         }),
         phone: StringColumn({
             label: 'Phone Number',
+            maxLength: 121,
         }),
     },
+    index: [
+        {
+            name: 'index',
+            unique: false,
+            element: 'vendor_manager_group',
+        },
+    ],
 })

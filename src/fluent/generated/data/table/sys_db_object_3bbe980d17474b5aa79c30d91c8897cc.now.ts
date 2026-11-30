@@ -36,12 +36,13 @@ export const x_803913_office_0_menu_item = Table({
     schema: {
         active: BooleanColumn({
             default: true,
+            maxLength: 0,
         }),
         description: MultiLineTextColumn({
             maxLength: 1000,
         }),
         dietary_info: ChoiceColumn({
-            dropdown: 'dropdown_with_none',
+            dropdown: 'none',
             choices: {
                 regular: {
                     label: 'Regular',
@@ -60,19 +61,23 @@ export const x_803913_office_0_menu_item = Table({
                     sequence: 3,
                 },
             },
+            maxLength: 40,
         }),
         price: DecimalColumn({
             mandatory: true,
+            maxLength: 15,
         }),
         name: StringColumn({
             label: 'Item Name',
             mandatory: true,
+            maxLength: 121,
         }),
         vendor: ReferenceColumn({
             referenceTable: 'x_803913_office_0_vendor',
+            maxLength: 32,
         }),
         category: ChoiceColumn({
-            dropdown: 'dropdown_with_none',
+            dropdown: 'none',
             choices: {
                 side: {
                     label: 'Side Dish',
@@ -96,6 +101,7 @@ export const x_803913_office_0_menu_item = Table({
                 },
             },
             mandatory: true,
+            maxLength: 40,
         }),
     },
 })

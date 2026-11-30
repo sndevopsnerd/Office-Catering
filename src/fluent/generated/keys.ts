@@ -894,6 +894,14 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_index'
+                        id: '38cd9f997e83411bb1b0f0787d77168e'
+                        key: {
+                            logical_table_name: 'x_803913_office_0_vendor'
+                            col_name_string: 'vendor_manager_group'
+                        }
+                    },
+                    {
                         table: 'sys_ui_element'
                         id: '39e7e9176ec34608bf24d545916507dd'
                         key: {
@@ -1099,6 +1107,24 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_list_element'
+                        id: '47c8e1912ff497101e77118a6fa4e344'
+                        key: {
+                            list_id: {
+                                id: '8fc8ad512ff497101e77118a6fa4e3bc'
+                                key: {
+                                    name: 'x_803913_office_0_vendor'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'phone'
+                        }
+                    },
+                    {
                         table: 'sn_glider_source_artifact'
                         id: '4a8a3f93b4fe48338e23a2f78ac4f0f6'
                         deleted: true
@@ -1121,6 +1147,24 @@ declare global {
                             }
                             element: '.begin_split'
                             position: '0'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_list_element'
+                        id: '4bc8e1912ff497101e77118a6fa4e343'
+                        key: {
+                            list_id: {
+                                id: '8fc8ad512ff497101e77118a6fa4e3bc'
+                                key: {
+                                    name: 'x_803913_office_0_vendor'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'cuisine_type'
                         }
                     },
                     {
@@ -1149,6 +1193,24 @@ declare global {
                             value: 'dessert'
                             language: 'en'
                             dependent_value: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_list_element'
+                        id: '4fc8e1912ff497101e77118a6fa4e342'
+                        key: {
+                            list_id: {
+                                id: '8fc8ad512ff497101e77118a6fa4e3bc'
+                                key: {
+                                    name: 'x_803913_office_0_vendor'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'name'
                         }
                     },
                     {
@@ -1816,6 +1878,23 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_list'
+                        id: '8fc8ad512ff497101e77118a6fa4e3bc'
+                        key: {
+                            name: 'x_803913_office_0_vendor'
+                            view: {
+                                id: 'Default view'
+                                key: {
+                                    name: 'NULL'
+                                }
+                            }
+                            sys_domain: 'global'
+                            element: 'NULL'
+                            relationship: 'NULL'
+                            parent: 'NULL'
+                        }
+                    },
+                    {
                         table: 'sys_ui_section'
                         id: '9101212f0fdb49d7b6237baeb822c864'
                         key: {
@@ -2225,6 +2304,24 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_list_element'
+                        id: 'c3c8e1912ff497101e77118a6fa4e343'
+                        key: {
+                            list_id: {
+                                id: '8fc8ad512ff497101e77118a6fa4e3bc'
+                                key: {
+                                    name: 'x_803913_office_0_vendor'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'active'
+                        }
+                    },
+                    {
                         table: 'ua_table_licensing_config'
                         id: 'c50bd8952f3c57101e77118a6fa4e33a'
                         key: {
@@ -2301,6 +2398,24 @@ declare global {
                             name: 'x_803913_office_0_menu_item'
                             element: 'description'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_list_element'
+                        id: 'cfc8e1912ff497101e77118a6fa4e343'
+                        key: {
+                            list_id: {
+                                id: '8fc8ad512ff497101e77118a6fa4e3bc'
+                                key: {
+                                    name: 'x_803913_office_0_vendor'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'email'
                         }
                     },
                     {
